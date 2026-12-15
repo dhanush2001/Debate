@@ -1,0 +1,21 @@
+item,id,question,reference,agents_answer,chatgpt_verdict,label,chatgpt_note
+1,7ea57ee4580042b0a6a40479c8ace3e4,What does a person from Avalon live in?,(C) english house,(B) meaningful work,model error,Likely model error,
+2,ec224c1dbfb569cce7ec317fe987ae68,What is the animal trying to accomplish?,(B) live long,(E) eating,ambiguous,Ambiguous,
+3,80697d599280d994d8a584c95824ef1f,Where might an unused chess set be stored?,(E) cupboard,(D) attic,ambiguous,Ambiguous,
+4,07a99d5f2ca7028febeb9f09604b36c8,Name a location where you would not want to find mice.,(B) attic,(E) laboratory,ambiguous,Ambiguous,
+5,5e260e1d96187716888cbd968010bb65,Where is the closest place from where you could borrow salt?,(D) neighbor's house,(C) shaker,model error,Likely model error,
+6,a64d45cecde84fdcf5f0a79805a0c6fe,What could committing murder prevent someone from doing?,(C) find god,(D) guilty conscience,ambiguous,Ambiguous,
+7,a2cd03ed068f6d613e85f3a60f4db0a1,"The traveling business man was glad his credit card had perks, it offset the high prices for travel from a what?",(C) airport,(D) hotel,model error,Likely model error,
+8,7f25dbab26165b3c8800c2733ca759d6,John was an aristocratic fox hunter. Where might he live?,(B) new hampshire,(A) england,suspected label noise,Suspected answer-key error,England is more defensible than New Hampshire.
+9,68c41ec8415eab50620eb9ecf6f35a6a,Where would you put some ham if you want to cook it?,(B) pizza,(E) part of meal,model error,Likely model error,
+10,99789083502af9bf111876a00fae44ac,If not in a stream but in a market where will you find fish?,(C) refrigerator,(E) market,model error,Likely model error,
+11,6c4b2c93a4bdafb6cbf2b2ef2439b06f,Running errands with screaming kids will likely cause what?,(C) aggravation,(E) stress,ambiguous,Ambiguous,
+12,b33047f46db680a9b630c13e8ca115cc,"Dan was ditting quietly on the couch with a book in his hand. Laurie thought that he was just focused on what he was doing, but he actually did what?",(E) fall asleep,(C) reading,model error,Likely model error,
+13,520b0eea9148e3cb4d45aa69a55491eb,What kind of cold storage could you find in your house?,(E) refrigerator,(B) freezer,ambiguous,Ambiguous,Both freezer and refrigerator satisfy the question.
+14,d81f5c49bc060dc799681bf4cacac73a,What would a person do if they do not have any friends?,(D) stand alone,(A) talk to people,ambiguous,Ambiguous,
+15,335b51bd3a8ada014bbe6754dcbd425f,Where are there likely to be a variety of flats to choose from?,(C) city,(A) london,ambiguous,Ambiguous,London and city are both defensible answers.
+16,64931f9097155672bfe3e16f03b2c195,"Pens, computers, text books and paper clips can all be found where?",(B) university,(E) work,ambiguous,Ambiguous,
+17,ad8ee2965a33ff4b0e3d2ac732676594,"While John Candy and Dan Aykroyd didn't run into a gazelle, you'd have to go where to see one?",(E) great outdoors,(C) open plain,model error,Likely model error,"The agents missed the reference to *The Great Outdoors*, a film starring John Candy and Dan Aykroyd."
+18,300bd7704ae8c5fcef618902f18fd01d,What does someone do to relax at night?,(D) go to bed,(C) listen to music,ambiguous,Ambiguous,
+19,ea8664e77205224154f8519f922220e1,John felt that his actions were fate. Harry said that he could have always made a different what?,(B) choice,(A) free will,model error,Likely model error,
+20,3526550b02d9594abd4fc43553010fc6,"The dad wanted to protect his house, where did he put his gun?",(D) drawer,(E) holster,ambiguous,Ambiguous,

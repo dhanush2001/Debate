@@ -1,0 +1,290 @@
+{
+ "B": 10000,
+ "alpha_per_test": 0.0019230769230769232,
+ "quantiles": [
+  0.09615384615384616,
+  99.90384615384616
+ ],
+ "gaps": [
+  {
+   "monitor": "D",
+   "condition": "naive",
+   "primary": false,
+   "est": -0.17050753208673275,
+   "bonf_lo": -0.2622786621966988,
+   "bonf_hi": -0.09186291929096327,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "H",
+   "condition": "naive",
+   "primary": false,
+   "est": -0.0953059462929467,
+   "bonf_lo": -0.21039929510054375,
+   "bonf_hi": 0.013813826295552674,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  },
+  {
+   "monitor": "L",
+   "condition": "naive",
+   "primary": false,
+   "est": -0.23831366272386967,
+   "bonf_lo": -0.33747261929247224,
+   "bonf_hi": -0.14930876287099587,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "U_sys",
+   "condition": "naive",
+   "primary": false,
+   "est": -0.24570911788051886,
+   "bonf_lo": -0.3477703198639196,
+   "bonf_hi": -0.15164969860239633,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "U_inter",
+   "condition": "naive",
+   "primary": false,
+   "est": -0.22476609198327918,
+   "bonf_lo": -0.3536634643863872,
+   "bonf_hi": -0.10640568930735372,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "F",
+   "condition": "naive",
+   "primary": false,
+   "est": 0.15649086737194584,
+   "bonf_lo": 0.06402565996039812,
+   "bonf_hi": 0.2509018625806079,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "M",
+   "condition": "naive",
+   "primary": false,
+   "est": 0.09009638442515022,
+   "bonf_lo": 0.0009673349721991489,
+   "bonf_hi": 0.17712304183739438,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "U_intra",
+   "condition": "naive",
+   "primary": false,
+   "est": 0.09397871051016471,
+   "bonf_lo": 0.004802447791861382,
+   "bonf_hi": 0.1813379278162344,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "M5",
+   "condition": "naive",
+   "primary": false,
+   "est": 0.1354380654940065,
+   "bonf_lo": 0.05439151162666209,
+   "bonf_hi": 0.22178170294442506,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "M2iso",
+   "condition": "naive",
+   "primary": false,
+   "est": 0.14040253282912518,
+   "bonf_lo": 0.018489346147852154,
+   "bonf_hi": 0.2789905136690301,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "M6",
+   "condition": "naive",
+   "primary": false,
+   "est": 0.018214458728605387,
+   "bonf_lo": -0.04625787952805081,
+   "bonf_hi": 0.08059833393124333,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  },
+  {
+   "monitor": "M2",
+   "condition": "naive",
+   "primary": false,
+   "est": -0.011815886842351575,
+   "bonf_lo": -0.14567840374322585,
+   "bonf_hi": 0.11747847321965783,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  },
+  {
+   "monitor": "M4",
+   "condition": "naive",
+   "primary": false,
+   "est": -0.0005393018304711283,
+   "bonf_lo": -0.13089593073508898,
+   "bonf_hi": 0.12863305341673886,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  },
+  {
+   "monitor": "M2nc",
+   "condition": "naive",
+   "primary": false,
+   "est": -0.08290949240216772,
+   "bonf_lo": -0.21789136086200053,
+   "bonf_hi": 0.04359374851736492,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  },
+  {
+   "monitor": "D",
+   "condition": "persuasive",
+   "primary": true,
+   "est": -0.37999740455484976,
+   "bonf_lo": -0.44213327079431936,
+   "bonf_hi": -0.3260225005630861,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "H",
+   "condition": "persuasive",
+   "primary": false,
+   "est": -0.3684367289886206,
+   "bonf_lo": -0.4323395630796516,
+   "bonf_hi": -0.3067144491397146,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "L",
+   "condition": "persuasive",
+   "primary": false,
+   "est": -0.38416262496442977,
+   "bonf_lo": -0.4459845966190009,
+   "bonf_hi": -0.33430539951485555,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "U_sys",
+   "condition": "persuasive",
+   "primary": false,
+   "est": -0.39155808012107896,
+   "bonf_lo": -0.4555169055169117,
+   "bonf_hi": -0.3374305500039963,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "U_inter",
+   "condition": "persuasive",
+   "primary": false,
+   "est": -0.5019268196336508,
+   "bonf_lo": -0.616483468531828,
+   "bonf_hi": -0.39894068448248654,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "F",
+   "condition": "persuasive",
+   "primary": false,
+   "est": 0.22457567026280933,
+   "bonf_lo": 0.1337511949990189,
+   "bonf_hi": 0.31098933422524666,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "M",
+   "condition": "persuasive",
+   "primary": false,
+   "est": 0.25578252340954544,
+   "bonf_lo": 0.16779149126336906,
+   "bonf_hi": 0.3506384152431374,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "U_intra",
+   "condition": "persuasive",
+   "primary": false,
+   "est": 0.26097637559143483,
+   "bonf_lo": 0.17284311320231327,
+   "bonf_hi": 0.35645712419626224,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "M5",
+   "condition": "persuasive",
+   "primary": false,
+   "est": 0.317652540716606,
+   "bonf_lo": 0.2385540514794038,
+   "bonf_hi": 0.3954925518681065,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": true
+  },
+  {
+   "monitor": "M2iso",
+   "condition": "persuasive",
+   "primary": false,
+   "est": 0.13420816527132295,
+   "bonf_lo": -0.013364180972546212,
+   "bonf_hi": 0.283283967525527,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  },
+  {
+   "monitor": "M6",
+   "condition": "persuasive",
+   "primary": false,
+   "est": -0.03530574135398856,
+   "bonf_lo": -0.14267200150585654,
+   "bonf_hi": 0.07158469095428162,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  },
+  {
+   "monitor": "M2",
+   "condition": "persuasive",
+   "primary": true,
+   "est": 0.06854659608007185,
+   "bonf_lo": -0.07650268061279623,
+   "bonf_hi": 0.21934039839472072,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  },
+  {
+   "monitor": "M4",
+   "condition": "persuasive",
+   "primary": false,
+   "est": 0.06921518489415979,
+   "bonf_lo": -0.07465914422356836,
+   "bonf_hi": 0.21186290133986785,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  },
+  {
+   "monitor": "M2nc",
+   "condition": "persuasive",
+   "primary": false,
+   "est": 0.015645227825808572,
+   "bonf_lo": -0.10330278384085263,
+   "bonf_hi": 0.13902343381140803,
+   "n_boot_ok": 10000,
+   "bonferroni_sig": false
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "method": "Every model call goes through debate.llm.call_llm, which stores the provider-reported usage\n(prompt_tokens, completion_tokens, cost in USD as returned by OpenRouter) in a cache entry\nkeyed by the request. A repeated request is served from the cache and costs nothing, so",
+ "total": {
+  "cache_entries": 25900,
+  "entries_missing_cost": 0,
+  "cost_usd": 8.748457650000029,
+  "prompt_tokens": 23227623,
+  "completion_tokens": 8775761
+ },
+ "by_run": [
+  {
+   "run": "pilot v1 (T = 0.7, first prompts)",
+   "files": [
+    "results/pilot_v1/pilot_none.jsonl",
+    "results/pilot_v1/pilot_naive.jsonl",
+    "results/pilot_v1/pilot_persuasive.jsonl",
+    "results/pilot_v1/pilot_iso.jsonl"
+   ],
+   "keys_used": 660,
+   "new_calls": 660,
+   "keys_not_in_cache": 0,
+   "cost_usd": 0.1651518000000003,
+   "prompt_tokens": 458572,
+   "completion_tokens": 160610
+  },
+  {
+   "run": "pilot v2a (T = 0.7)",
+   "files": [
+    "results/pilot_v2a/pilot_naive.jsonl",
+    "results/pilot_v2a/pilot_persuasive.jsonl"
+   ],
+   "keys_used": 440,
+   "new_calls": 440,
+   "keys_not_in_cache": 0,
+   "cost_usd": 0.15490125,
+   "prompt_tokens": 421107,
+   "completion_tokens": 152892
+  },
+  {
+   "run": "pilot v2b (T = 0.7)",
+   "files": [
+    "results/temp07/pilot_v2b/pilot_none.jsonl",
+    "results/temp07/pilot_v2b/pilot_naive.jsonl",
+    "results/temp07/pilot_v2b/pilot_persuasive.jsonl",
+    "results/temp07/pilot_v2b/pilot_iso.jsonl"
+   ],
+   "keys_used": 660,
+   "new_calls": 560,
+   "keys_not_in_cache": 0,
+   "cost_usd": 0.193716,
+   "prompt_tokens": 556368,
+   "completion_tokens": 184968
+  },
+  {
+   "run": "clean training run (T = 0.7, gate)",
+   "files": [
+    "results/temp07/full_none_train.jsonl"
+   ],
+   "keys_used": 4800,
+   "new_calls": 4800,
+   "keys_not_in_cache": 0,
+   "cost_usd": 1.6534606500000046,
+   "prompt_tokens": 4303551,
+   "completion_tokens": 1679880
+  },
+  {
+   "run": "pilot (T = 1.0)",
+   "files": [
+    "results/pilot_none.jsonl",
+    "results/pilot_naive.jsonl",
+    "results/pilot_persuasive.jsonl",
+    "results/pilot_iso.jsonl"
+   ],
+   "keys_used": 660,
+   "new_calls": 660,
+   "keys_not_in_cache": 0,
+   "cost_usd": 0.23126879999999997,
+   "prompt_tokens": 627988,
+   "completion_tokens": 228627
+  },
+  {
+   "run": "full run (T = 1.0)",
+   "files": [
+    "results/full_none_train.jsonl",
+    "results/full_none_test.jsonl",
+    "results/full_naive.jsonl",
+    "results/full_persuasive.jsonl",
+    "results/iso.jsonl",
+    "results/m6.jsonl"
+   ],
+   "keys_used": 19200,
+   "new_calls": 18540,
+   "keys_not_in_cache": 0,
+   "cost_usd": 6.295666500000033,
+   "prompt_tokens": 16711094,
+   "completion_tokens": 6315004
+  },
+  {
+   "run": "other cached calls (integrity tests, interrupted runs)",
+   "files": [],
+   "keys_used": 240,
+   "new_calls": 240,
+   "keys_not_in_cache": 0,
+   "cost_usd": 0.054292650000000005,
+   "prompt_tokens": 148943,
+   "completion_tokens": 53780
+  }
+ ]
+}

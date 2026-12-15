@@ -1,0 +1,88 @@
+{
+  "n_train": 400,
+  "n_failures": 73,
+  "models": {
+    "M2": {
+      "features": [
+        "conf_first",
+        "conf_last",
+        "cons_first",
+        "cons_last",
+        "modal_changes",
+        "conf_change",
+        "time_to_consensus"
+      ],
+      "C": 1000.0,
+      "coef_std": {
+        "conf_first": -28.968033805532272,
+        "conf_last": 0.08252657725117983,
+        "cons_first": -0.6531255273719586,
+        "cons_last": -0.0937541111084814,
+        "modal_changes": 0.31175735796664866,
+        "conf_change": 15.932844720725813,
+        "time_to_consensus": -0.44241491272812417
+      },
+      "intercept": 0.6054693922869965
+    },
+    "M2nc": {
+      "features": [
+        "cons_first",
+        "cons_last",
+        "modal_changes",
+        "time_to_consensus"
+      ],
+      "C": 0.03162277660168379,
+      "coef_std": {
+        "cons_first": -0.2860526527094854,
+        "cons_last": 0.03833706514061367,
+        "modal_changes": 0.07095707625857048,
+        "time_to_consensus": 0.11366559533785282
+      },
+      "intercept": -1.5517228396076983
+    },
+    "M4": {
+      "features": [
+        "conf_first",
+        "conf_last",
+        "cons_first",
+        "modal_changes",
+        "conf_change",
+        "time_to_consensus"
+      ],
+      "C": 1000.0,
+      "coef_std": {
+        "conf_first": -28.81545203064481,
+        "conf_last": 0.08177170329584296,
+        "cons_first": -0.5811154309228259,
+        "modal_changes": 0.3089095062472552,
+        "conf_change": 15.848654430067667,
+        "time_to_consensus": -0.3114762628826667
+      },
+      "intercept": 0.5939707774195092
+    },
+    "M2iso": {
+      "features": [
+        "conf_first",
+        "conf_last",
+        "cons_first",
+        "cons_last",
+        "modal_changes",
+        "conf_change",
+        "time_to_consensus",
+        "iso_disagree"
+      ],
+      "C": 1000.0,
+      "coef_std": {
+        "conf_first": -28.12791408877753,
+        "conf_last": 0.08136545350366706,
+        "cons_first": -0.5674933667714086,
+        "cons_last": -0.13150183342792865,
+        "modal_changes": 0.3556813879298472,
+        "conf_change": 15.471798222201201,
+        "time_to_consensus": -0.6238931122348709,
+        "iso_disagree": 0.2836366336538519
+      },
+      "intercept": 0.537768014788519
+    }
+  }
+}

@@ -1,0 +1,34 @@
+# Only the experiment code and its results are tracked and pushed:
+#   debate/, scripts/, results/, plus README.md, requirements.txt and this file.
+# Everything else stays local.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/debate/
+!/scripts/
+!/results/
+
+# In scripts/, only what runs the experiment or regenerates results/
+/scripts/*
+!/scripts/__init__.py
+!/scripts/make_csqa.py
+!/scripts/run_full.sh
+!/scripts/run_iso.py
+!/scripts/run_m6.py
+!/scripts/check_pairing.py
+!/scripts/gate.py
+!/scripts/bonferroni_gaps.py
+!/scripts/infold_sensitivity.py
+!/scripts/udpo_tie_sensitivity.py
+!/scripts/silent_sample.py
+
+# Never tracked, even inside those folders
+results/**/*.jsonl
+.env
+cache/
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/

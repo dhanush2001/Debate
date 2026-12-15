@@ -1,0 +1,9 @@
+# Versions used for every result in results/ (Python 3.11, conda env "capstone").
+# scikit-learn is pinned: debate/monitors.py passes l1_ratios / use_legacy_attributes to
+# LogisticRegressionCV, which older releases (e.g. 1.6.1) reject.
+litellm==1.112.2
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+scikit-learn==1.9.1
+datasets==5.2.0      # scripts/make_csqa.py (CommonsenseQA download)
